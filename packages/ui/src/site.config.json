@@ -1,0 +1,16 @@
+{
+  "id": "stratum",
+  "name": "Stratum",
+  "tagline": "Build something that stays",
+  "description": "Stratum is a complete, responsive Uivaro UI template with account, authentication, security and policy pages. Available for Next.js and React + Vite.",
+  "url": "https://stratum.manikanta.net",
+  "repository": "https://github.com/manikanta9176/uivaro-stratum",
+  "supportUrl": "https://github.com/manikanta9176/uivaro-stratum/issues",
+  "operator": "Uivaro",
+  "demoOnly": true,
+  "backend": "dflow",
+  "theme": {
+    "background": "#f4f7fb",
+    "accent": "#3354c8"
+  }
+}
